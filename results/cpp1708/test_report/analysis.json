@@ -1,0 +1,1983 @@
+{
+  "comparisons": {
+    "CePFi four descriptors": {
+      "kind": "current CePFi refit",
+      "full": {
+        "selected": {
+          "threshold": 0.43,
+          "tp": 68,
+          "tn": 81,
+          "fp": 15,
+          "fn": 10,
+          "mcc": 0.712459282293274,
+          "accuracy": 0.8563218390804598,
+          "sensitivity": 0.8717948717948718,
+          "specificity": 0.84375,
+          "auroc": 0.9134615384615384,
+          "average_precision": 0.8962144438931217,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 67,
+          "tn": 83,
+          "fp": 13,
+          "fn": 11,
+          "mcc": 0.7220165666126886,
+          "accuracy": 0.8620689655172413,
+          "sensitivity": 0.8589743589743589,
+          "specificity": 0.8645833333333334,
+          "auroc": 0.9134615384615384,
+          "average_precision": 0.8962144438931217,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        }
+      },
+      "historical_overlap_excluded": {
+        "selected": {
+          "threshold": 0.43,
+          "tp": 53,
+          "tn": 81,
+          "fp": 15,
+          "fn": 7,
+          "mcc": 0.713345028495429,
+          "accuracy": 0.8589743589743589,
+          "sensitivity": 0.8833333333333333,
+          "specificity": 0.84375,
+          "auroc": 0.9069444444444444,
+          "average_precision": 0.8589507153263729,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 52,
+          "tn": 83,
+          "fp": 13,
+          "fn": 8,
+          "mcc": 0.7216053531635458,
+          "accuracy": 0.8653846153846154,
+          "sensitivity": 0.8666666666666667,
+          "specificity": 0.8645833333333334,
+          "auroc": 0.9069444444444444,
+          "average_precision": 0.8589507153263729,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        }
+      }
+    },
+    "post_cnn3_film": {
+      "kind": "prior CePFi refit",
+      "full": {
+        "selected": {
+          "threshold": 0.52,
+          "tp": 69,
+          "tn": 80,
+          "fp": 16,
+          "fn": 9,
+          "mcc": 0.7142855690244836,
+          "accuracy": 0.8563218390804598,
+          "sensitivity": 0.8846153846153846,
+          "specificity": 0.8333333333333334,
+          "auroc": 0.9101228632478633,
+          "average_precision": 0.8927070232368634,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 69,
+          "tn": 78,
+          "fp": 18,
+          "fn": 9,
+          "mcc": 0.6933752452815364,
+          "accuracy": 0.8448275862068966,
+          "sensitivity": 0.8846153846153846,
+          "specificity": 0.8125,
+          "auroc": 0.9101228632478633,
+          "average_precision": 0.8927070232368634,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        }
+      },
+      "historical_overlap_excluded": {
+        "selected": {
+          "threshold": 0.52,
+          "tp": 53,
+          "tn": 80,
+          "fp": 16,
+          "fn": 7,
+          "mcc": 0.7020115786355645,
+          "accuracy": 0.8525641025641025,
+          "sensitivity": 0.8833333333333333,
+          "specificity": 0.8333333333333334,
+          "auroc": 0.9013888888888889,
+          "average_precision": 0.8515339019165673,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 53,
+          "tn": 78,
+          "fp": 18,
+          "fn": 7,
+          "mcc": 0.67979479334611,
+          "accuracy": 0.8397435897435898,
+          "sensitivity": 0.8833333333333333,
+          "specificity": 0.8125,
+          "auroc": 0.9013888888888889,
+          "average_precision": 0.8515339019165673,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        }
+      }
+    },
+    "post_cnn3_film__peptideclm": {
+      "kind": "prior CePFi refit",
+      "full": {
+        "selected": {
+          "threshold": 0.54,
+          "tp": 56,
+          "tn": 88,
+          "fp": 8,
+          "fn": 22,
+          "mcc": 0.6544962831180821,
+          "accuracy": 0.8275862068965517,
+          "sensitivity": 0.717948717948718,
+          "specificity": 0.9166666666666666,
+          "auroc": 0.8850160256410257,
+          "average_precision": 0.8879265051352211,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 56,
+          "tn": 88,
+          "fp": 8,
+          "fn": 22,
+          "mcc": 0.6544962831180821,
+          "accuracy": 0.8275862068965517,
+          "sensitivity": 0.717948717948718,
+          "specificity": 0.9166666666666666,
+          "auroc": 0.8850160256410257,
+          "average_precision": 0.8879265051352211,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        }
+      },
+      "historical_overlap_excluded": {
+        "selected": {
+          "threshold": 0.54,
+          "tp": 42,
+          "tn": 88,
+          "fp": 8,
+          "fn": 18,
+          "mcc": 0.6428709192893427,
+          "accuracy": 0.8333333333333334,
+          "sensitivity": 0.7,
+          "specificity": 0.9166666666666666,
+          "auroc": 0.8701388888888889,
+          "average_precision": 0.848386562477004,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 42,
+          "tn": 88,
+          "fp": 8,
+          "fn": 18,
+          "mcc": 0.6428709192893427,
+          "accuracy": 0.8333333333333334,
+          "sensitivity": 0.7,
+          "specificity": 0.9166666666666666,
+          "auroc": 0.8701388888888889,
+          "average_precision": 0.848386562477004,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        }
+      }
+    },
+    "cpplocpred_refit": {
+      "kind": "published architecture refit",
+      "full": {
+        "selected": {
+          "threshold": 0.52,
+          "tp": 60,
+          "tn": 83,
+          "fp": 13,
+          "fn": 18,
+          "mcc": 0.6387379190435558,
+          "accuracy": 0.8218390804597702,
+          "sensitivity": 0.7692307692307693,
+          "specificity": 0.8645833333333334,
+          "auroc": 0.8985042735042735,
+          "average_precision": 0.8809282290581772,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 63,
+          "tn": 82,
+          "fp": 14,
+          "fn": 15,
+          "mcc": 0.6627002739468114,
+          "accuracy": 0.8333333333333334,
+          "sensitivity": 0.8076923076923077,
+          "specificity": 0.8541666666666666,
+          "auroc": 0.8985042735042735,
+          "average_precision": 0.8809282290581772,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        }
+      },
+      "historical_overlap_excluded": {
+        "selected": {
+          "threshold": 0.52,
+          "tp": 45,
+          "tn": 83,
+          "fp": 13,
+          "fn": 15,
+          "mcc": 0.6186784455601341,
+          "accuracy": 0.8205128205128205,
+          "sensitivity": 0.75,
+          "specificity": 0.8645833333333334,
+          "auroc": 0.8874131944444444,
+          "average_precision": 0.8342814048440046,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 48,
+          "tn": 82,
+          "fp": 14,
+          "fn": 12,
+          "mcc": 0.6503391227700772,
+          "accuracy": 0.8333333333333334,
+          "sensitivity": 0.8,
+          "specificity": 0.8541666666666666,
+          "auroc": 0.8874131944444444,
+          "average_precision": 0.8342814048440046,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        }
+      }
+    },
+    "mlcpp_refit": {
+      "kind": "published architecture refit",
+      "full": {
+        "selected": {
+          "threshold": 0.43,
+          "tp": 68,
+          "tn": 71,
+          "fp": 25,
+          "fn": 10,
+          "mcc": 0.609549370025483,
+          "accuracy": 0.7988505747126436,
+          "sensitivity": 0.8717948717948718,
+          "specificity": 0.7395833333333334,
+          "auroc": 0.8982371794871795,
+          "average_precision": 0.8849170132907146,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 61,
+          "tn": 79,
+          "fp": 17,
+          "fn": 17,
+          "mcc": 0.6049679487179487,
+          "accuracy": 0.8045977011494253,
+          "sensitivity": 0.782051282051282,
+          "specificity": 0.8229166666666666,
+          "auroc": 0.8982371794871795,
+          "average_precision": 0.8849170132907146,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        }
+      },
+      "historical_overlap_excluded": {
+        "selected": {
+          "threshold": 0.43,
+          "tp": 52,
+          "tn": 71,
+          "fp": 25,
+          "fn": 8,
+          "mcc": 0.5899348941640029,
+          "accuracy": 0.7884615384615384,
+          "sensitivity": 0.8666666666666667,
+          "specificity": 0.7395833333333334,
+          "auroc": 0.8890625,
+          "average_precision": 0.8416509505944288,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 46,
+          "tn": 79,
+          "fp": 17,
+          "fn": 14,
+          "mcc": 0.5845809932786727,
+          "accuracy": 0.8012820512820513,
+          "sensitivity": 0.7666666666666667,
+          "specificity": 0.8229166666666666,
+          "auroc": 0.8890625,
+          "average_precision": 0.8416509505944288,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        }
+      }
+    },
+    "mlcpp2_refit": {
+      "kind": "published architecture refit",
+      "full": {
+        "selected": {
+          "threshold": 0.61,
+          "tp": 61,
+          "tn": 81,
+          "fp": 15,
+          "fn": 17,
+          "mcc": 0.6274794864107623,
+          "accuracy": 0.8160919540229885,
+          "sensitivity": 0.782051282051282,
+          "specificity": 0.84375,
+          "auroc": 0.8717948717948718,
+          "average_precision": 0.8202528510015077,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 64,
+          "tn": 78,
+          "fp": 18,
+          "fn": 14,
+          "mcc": 0.6306589798279167,
+          "accuracy": 0.8160919540229885,
+          "sensitivity": 0.8205128205128205,
+          "specificity": 0.8125,
+          "auroc": 0.8717948717948718,
+          "average_precision": 0.8202528510015077,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        }
+      },
+      "historical_overlap_excluded": {
+        "selected": {
+          "threshold": 0.61,
+          "tp": 47,
+          "tn": 81,
+          "fp": 15,
+          "fn": 13,
+          "mcc": 0.6234142546299147,
+          "accuracy": 0.8205128205128205,
+          "sensitivity": 0.7833333333333333,
+          "specificity": 0.84375,
+          "auroc": 0.865625,
+          "average_precision": 0.7808230579706732,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 49,
+          "tn": 78,
+          "fp": 18,
+          "fn": 11,
+          "mcc": 0.6183644909240453,
+          "accuracy": 0.8141025641025641,
+          "sensitivity": 0.8166666666666667,
+          "specificity": 0.8125,
+          "auroc": 0.865625,
+          "average_precision": 0.7808230579706732,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        }
+      }
+    },
+    "perseucpp_refit": {
+      "kind": "published architecture refit",
+      "full": {
+        "selected": {
+          "threshold": 0.42,
+          "tp": 67,
+          "tn": 67,
+          "fp": 29,
+          "fn": 11,
+          "mcc": 0.5568910256410257,
+          "accuracy": 0.7701149425287356,
+          "sensitivity": 0.8589743589743589,
+          "specificity": 0.6979166666666666,
+          "auroc": 0.8902243589743589,
+          "average_precision": 0.8749797887678759,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 59,
+          "tn": 78,
+          "fp": 18,
+          "fn": 19,
+          "mcc": 0.569633407387695,
+          "accuracy": 0.7873563218390804,
+          "sensitivity": 0.7564102564102564,
+          "specificity": 0.8125,
+          "auroc": 0.8902243589743589,
+          "average_precision": 0.8749797887678759,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        }
+      },
+      "historical_overlap_excluded": {
+        "selected": {
+          "threshold": 0.42,
+          "tp": 52,
+          "tn": 67,
+          "fp": 29,
+          "fn": 8,
+          "mcc": 0.5497511595700001,
+          "accuracy": 0.7628205128205128,
+          "sensitivity": 0.8666666666666667,
+          "specificity": 0.6979166666666666,
+          "auroc": 0.8836805555555556,
+          "average_precision": 0.8287335154214943,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 45,
+          "tn": 78,
+          "fp": 18,
+          "fn": 15,
+          "mcc": 0.5577274494178149,
+          "accuracy": 0.7884615384615384,
+          "sensitivity": 0.75,
+          "specificity": 0.8125,
+          "auroc": 0.8836805555555556,
+          "average_precision": 0.8287335154214943,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        }
+      }
+    },
+    "plm4cpps_refit": {
+      "kind": "published architecture refit",
+      "full": {
+        "selected": {
+          "threshold": 0.52,
+          "tp": 71,
+          "tn": 72,
+          "fp": 24,
+          "fn": 7,
+          "mcc": 0.6595081942393487,
+          "accuracy": 0.8218390804597702,
+          "sensitivity": 0.9102564102564102,
+          "specificity": 0.75,
+          "auroc": 0.9021768162393162,
+          "average_precision": 0.8628920803791672,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 71,
+          "tn": 72,
+          "fp": 24,
+          "fn": 7,
+          "mcc": 0.6595081942393487,
+          "accuracy": 0.8218390804597702,
+          "sensitivity": 0.9102564102564102,
+          "specificity": 0.75,
+          "auroc": 0.9021768162393162,
+          "average_precision": 0.8628920803791672,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        }
+      },
+      "historical_overlap_excluded": {
+        "selected": {
+          "threshold": 0.52,
+          "tp": 55,
+          "tn": 72,
+          "fp": 24,
+          "fn": 5,
+          "mcc": 0.6487256568126493,
+          "accuracy": 0.8141025641025641,
+          "sensitivity": 0.9166666666666666,
+          "specificity": 0.75,
+          "auroc": 0.8958333333333334,
+          "average_precision": 0.8065743797065543,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 55,
+          "tn": 72,
+          "fp": 24,
+          "fn": 5,
+          "mcc": 0.6487256568126493,
+          "accuracy": 0.8141025641025641,
+          "sensitivity": 0.9166666666666666,
+          "specificity": 0.75,
+          "auroc": 0.8958333333333334,
+          "average_precision": 0.8065743797065543,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        }
+      }
+    },
+    "siamesecpp_refit": {
+      "kind": "published architecture refit",
+      "full": {
+        "selected": {
+          "threshold": 0.37,
+          "tp": 67,
+          "tn": 71,
+          "fp": 25,
+          "fn": 11,
+          "mcc": 0.5963319720651314,
+          "accuracy": 0.7931034482758621,
+          "sensitivity": 0.8589743589743589,
+          "specificity": 0.7395833333333334,
+          "auroc": 0.8736645299145299,
+          "average_precision": 0.8334747332925947,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 64,
+          "tn": 75,
+          "fp": 21,
+          "fn": 14,
+          "mcc": 0.5986924802872624,
+          "accuracy": 0.7988505747126436,
+          "sensitivity": 0.8205128205128205,
+          "specificity": 0.78125,
+          "auroc": 0.8736645299145299,
+          "average_precision": 0.8334747332925947,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        }
+      },
+      "historical_overlap_excluded": {
+        "selected": {
+          "threshold": 0.37,
+          "tp": 51,
+          "tn": 71,
+          "fp": 25,
+          "fn": 9,
+          "mcc": 0.5738582772500724,
+          "accuracy": 0.782051282051282,
+          "sensitivity": 0.85,
+          "specificity": 0.7395833333333334,
+          "auroc": 0.8651041666666667,
+          "average_precision": 0.7833387444382652,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 48,
+          "tn": 75,
+          "fp": 21,
+          "fn": 12,
+          "mcc": 0.5693640419747747,
+          "accuracy": 0.7884615384615384,
+          "sensitivity": 0.8,
+          "specificity": 0.78125,
+          "auroc": 0.8651041666666667,
+          "average_precision": 0.7833387444382652,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        }
+      }
+    },
+    "kelm_cpppred_refit": {
+      "kind": "published architecture refit",
+      "full": {
+        "selected": {
+          "threshold": 0.39,
+          "tp": 67,
+          "tn": 67,
+          "fp": 29,
+          "fn": 11,
+          "mcc": 0.5568910256410257,
+          "accuracy": 0.7701149425287356,
+          "sensitivity": 0.8589743589743589,
+          "specificity": 0.6979166666666666,
+          "auroc": 0.8683226495726496,
+          "average_precision": 0.8460328556066739,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 61,
+          "tn": 76,
+          "fp": 20,
+          "fn": 17,
+          "mcc": 0.5720017679400339,
+          "accuracy": 0.7873563218390804,
+          "sensitivity": 0.782051282051282,
+          "specificity": 0.7916666666666666,
+          "auroc": 0.8683226495726496,
+          "average_precision": 0.8460328556066739,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        }
+      },
+      "historical_overlap_excluded": {
+        "selected": {
+          "threshold": 0.39,
+          "tp": 51,
+          "tn": 67,
+          "fp": 29,
+          "fn": 9,
+          "mcc": 0.5333029219673818,
+          "accuracy": 0.7564102564102564,
+          "sensitivity": 0.85,
+          "specificity": 0.6979166666666666,
+          "auroc": 0.8503472222222223,
+          "average_precision": 0.7895191332071121,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 45,
+          "tn": 76,
+          "fp": 20,
+          "fn": 15,
+          "mcc": 0.5345224838248488,
+          "accuracy": 0.7756410256410257,
+          "sensitivity": 0.75,
+          "specificity": 0.7916666666666666,
+          "auroc": 0.8503472222222223,
+          "average_precision": 0.7895191332071121,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        }
+      }
+    },
+    "kelm_cpppred_refit_motifs_refitted": {
+      "kind": "published architecture refit",
+      "full": {
+        "selected": {
+          "threshold": 0.46,
+          "tp": 65,
+          "tn": 77,
+          "fp": 19,
+          "fn": 13,
+          "mcc": 0.6323836342336516,
+          "accuracy": 0.8160919540229885,
+          "sensitivity": 0.8333333333333334,
+          "specificity": 0.8020833333333334,
+          "auroc": 0.8804754273504274,
+          "average_precision": 0.8708464780962099,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 61,
+          "tn": 79,
+          "fp": 17,
+          "fn": 17,
+          "mcc": 0.6049679487179487,
+          "accuracy": 0.8045977011494253,
+          "sensitivity": 0.782051282051282,
+          "specificity": 0.8229166666666666,
+          "auroc": 0.8804754273504274,
+          "average_precision": 0.8708464780962099,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        }
+      },
+      "historical_overlap_excluded": {
+        "selected": {
+          "threshold": 0.46,
+          "tp": 49,
+          "tn": 77,
+          "fp": 19,
+          "fn": 11,
+          "mcc": 0.6070586632181731,
+          "accuracy": 0.8076923076923077,
+          "sensitivity": 0.8166666666666667,
+          "specificity": 0.8020833333333334,
+          "auroc": 0.8649305555555555,
+          "average_precision": 0.8252449567011493,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 45,
+          "tn": 79,
+          "fp": 17,
+          "fn": 15,
+          "mcc": 0.5695645183495899,
+          "accuracy": 0.7948717948717948,
+          "sensitivity": 0.75,
+          "specificity": 0.8229166666666666,
+          "auroc": 0.8649305555555555,
+          "average_precision": 0.8252449567011493,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        }
+      }
+    },
+    "composition_floor": {
+      "kind": "reference floor",
+      "full": {
+        "selected": {
+          "threshold": 0.48,
+          "tp": 56,
+          "tn": 77,
+          "fp": 19,
+          "fn": 22,
+          "mcc": 0.5222335878013977,
+          "accuracy": 0.764367816091954,
+          "sensitivity": 0.717948717948718,
+          "specificity": 0.8020833333333334,
+          "auroc": 0.8509615384615384,
+          "average_precision": 0.8317615889282847,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 52,
+          "tn": 81,
+          "fp": 15,
+          "fn": 26,
+          "mcc": 0.5216491146893536,
+          "accuracy": 0.764367816091954,
+          "sensitivity": 0.6666666666666666,
+          "specificity": 0.84375,
+          "auroc": 0.8509615384615384,
+          "average_precision": 0.8317615889282847,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        }
+      },
+      "historical_overlap_excluded": {
+        "selected": {
+          "threshold": 0.48,
+          "tp": 45,
+          "tn": 77,
+          "fp": 19,
+          "fn": 15,
+          "mcc": 0.5460494545308862,
+          "accuracy": 0.782051282051282,
+          "sensitivity": 0.75,
+          "specificity": 0.8020833333333334,
+          "auroc": 0.8536458333333333,
+          "average_precision": 0.7974974595371308,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 41,
+          "tn": 81,
+          "fp": 15,
+          "fn": 19,
+          "mcc": 0.5345600661157868,
+          "accuracy": 0.782051282051282,
+          "sensitivity": 0.6833333333333333,
+          "specificity": 0.84375,
+          "auroc": 0.8536458333333333,
+          "average_precision": 0.7974974595371308,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        }
+      }
+    },
+    "charge_floor": {
+      "kind": "reference floor",
+      "full": {
+        "selected": {
+          "threshold": 0.59,
+          "tp": 35,
+          "tn": 87,
+          "fp": 9,
+          "fn": 43,
+          "mcc": 0.40613839138057445,
+          "accuracy": 0.7011494252873564,
+          "sensitivity": 0.44871794871794873,
+          "specificity": 0.90625,
+          "auroc": 0.7646901709401709,
+          "average_precision": 0.7661138724572635,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 44,
+          "tn": 76,
+          "fp": 20,
+          "fn": 34,
+          "mcc": 0.3669145829601369,
+          "accuracy": 0.6896551724137931,
+          "sensitivity": 0.5641025641025641,
+          "specificity": 0.7916666666666666,
+          "auroc": 0.7646901709401709,
+          "average_precision": 0.7661138724572635,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        }
+      },
+      "historical_overlap_excluded": {
+        "selected": {
+          "threshold": 0.59,
+          "tp": 22,
+          "tn": 87,
+          "fp": 9,
+          "fn": 38,
+          "mcc": 0.33274033274049913,
+          "accuracy": 0.6987179487179487,
+          "sensitivity": 0.36666666666666664,
+          "specificity": 0.90625,
+          "auroc": 0.7473958333333334,
+          "average_precision": 0.6817910691953063,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 29,
+          "tn": 76,
+          "fp": 20,
+          "fn": 31,
+          "mcc": 0.2882398391002789,
+          "accuracy": 0.6730769230769231,
+          "sensitivity": 0.48333333333333334,
+          "specificity": 0.7916666666666666,
+          "auroc": 0.7473958333333334,
+          "average_precision": 0.6817910691953063,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        }
+      }
+    },
+    "cepfi_v3": {
+      "kind": "prior CePFi refit",
+      "full": {
+        "selected": {
+          "threshold": 0.54,
+          "tp": 59,
+          "tn": 87,
+          "fp": 9,
+          "fn": 19,
+          "mcc": 0.6754083929505117,
+          "accuracy": 0.8390804597701149,
+          "sensitivity": 0.7564102564102564,
+          "specificity": 0.90625,
+          "auroc": 0.9201388888888888,
+          "average_precision": 0.8991412252992698,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 67,
+          "tn": 87,
+          "fp": 9,
+          "fn": 11,
+          "mcc": 0.7672764526533651,
+          "accuracy": 0.8850574712643678,
+          "sensitivity": 0.8589743589743589,
+          "specificity": 0.90625,
+          "auroc": 0.9201388888888888,
+          "average_precision": 0.8991412252992698,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        }
+      },
+      "historical_overlap_excluded": {
+        "selected": {
+          "threshold": 0.54,
+          "tp": 45,
+          "tn": 87,
+          "fp": 9,
+          "fn": 15,
+          "mcc": 0.6710943652414492,
+          "accuracy": 0.8461538461538461,
+          "sensitivity": 0.75,
+          "specificity": 0.90625,
+          "auroc": 0.9130208333333333,
+          "average_precision": 0.8588265602792142,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 51,
+          "tn": 87,
+          "fp": 9,
+          "fn": 9,
+          "mcc": 0.75625,
+          "accuracy": 0.8846153846153846,
+          "sensitivity": 0.85,
+          "specificity": 0.90625,
+          "auroc": 0.9130208333333333,
+          "average_precision": 0.8588265602792142,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        }
+      }
+    },
+    "graphcpp_refit": {
+      "kind": "published architecture refit",
+      "full": {
+        "selected": {
+          "threshold": 0.43,
+          "tp": 68,
+          "tn": 71,
+          "fp": 25,
+          "fn": 10,
+          "mcc": 0.609549370025483,
+          "accuracy": 0.7988505747126436,
+          "sensitivity": 0.8717948717948718,
+          "specificity": 0.7395833333333334,
+          "auroc": 0.8653846153846154,
+          "average_precision": 0.8238520863880257,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 64,
+          "tn": 77,
+          "fp": 19,
+          "fn": 14,
+          "mcc": 0.6199113800020984,
+          "accuracy": 0.8103448275862069,
+          "sensitivity": 0.8205128205128205,
+          "specificity": 0.8020833333333334,
+          "auroc": 0.8653846153846154,
+          "average_precision": 0.8238520863880257,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        }
+      },
+      "historical_overlap_excluded": {
+        "selected": {
+          "threshold": 0.43,
+          "tp": 53,
+          "tn": 71,
+          "fp": 25,
+          "fn": 7,
+          "mcc": 0.6061032181989394,
+          "accuracy": 0.7948717948717948,
+          "sensitivity": 0.8833333333333333,
+          "specificity": 0.7395833333333334,
+          "auroc": 0.8626736111111111,
+          "average_precision": 0.7753070654133731,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 50,
+          "tn": 77,
+          "fp": 19,
+          "fn": 10,
+          "mcc": 0.6224230566390907,
+          "accuracy": 0.8141025641025641,
+          "sensitivity": 0.8333333333333334,
+          "specificity": 0.8020833333333334,
+          "auroc": 0.8626736111111111,
+          "average_precision": 0.7753070654133731,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        }
+      }
+    },
+    "practicpp_refit": {
+      "kind": "published architecture refit",
+      "full": {
+        "selected": {
+          "threshold": 0.46,
+          "tp": 69,
+          "tn": 75,
+          "fp": 21,
+          "fn": 9,
+          "mcc": 0.6626870114100435,
+          "accuracy": 0.8275862068965517,
+          "sensitivity": 0.8846153846153846,
+          "specificity": 0.78125,
+          "auroc": 0.8947649572649573,
+          "average_precision": 0.8658266779506131,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 67,
+          "tn": 77,
+          "fp": 19,
+          "fn": 11,
+          "mcc": 0.6575544472310603,
+          "accuracy": 0.8275862068965517,
+          "sensitivity": 0.8589743589743589,
+          "specificity": 0.8020833333333334,
+          "auroc": 0.8947649572649573,
+          "average_precision": 0.8658266779506131,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        }
+      },
+      "historical_overlap_excluded": {
+        "selected": {
+          "threshold": 0.46,
+          "tp": 53,
+          "tn": 75,
+          "fp": 21,
+          "fn": 7,
+          "mcc": 0.6474972098651272,
+          "accuracy": 0.8205128205128205,
+          "sensitivity": 0.8833333333333333,
+          "specificity": 0.78125,
+          "auroc": 0.8892361111111111,
+          "average_precision": 0.8231718413325414,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 52,
+          "tn": 77,
+          "fp": 19,
+          "fn": 8,
+          "mcc": 0.6533357145631776,
+          "accuracy": 0.8269230769230769,
+          "sensitivity": 0.8666666666666667,
+          "specificity": 0.8020833333333334,
+          "auroc": 0.8892361111111111,
+          "average_precision": 0.8231718413325414,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        }
+      }
+    },
+    "protbert_esm2_fusion_reconstruction": {
+      "kind": "local reconstruction",
+      "full": {
+        "selected": {
+          "threshold": 0.35,
+          "tp": 61,
+          "tn": 71,
+          "fp": 25,
+          "fn": 17,
+          "mcc": 0.5188702365423276,
+          "accuracy": 0.7586206896551724,
+          "sensitivity": 0.782051282051282,
+          "specificity": 0.7395833333333334,
+          "auroc": 0.8486912393162394,
+          "average_precision": 0.829033861530056,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 60,
+          "tn": 75,
+          "fp": 21,
+          "fn": 18,
+          "mcc": 0.548834098568161,
+          "accuracy": 0.7758620689655172,
+          "sensitivity": 0.7692307692307693,
+          "specificity": 0.78125,
+          "auroc": 0.8486912393162394,
+          "average_precision": 0.829033861530056,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        }
+      },
+      "historical_overlap_excluded": {
+        "selected": {
+          "threshold": 0.35,
+          "tp": 44,
+          "tn": 71,
+          "fp": 25,
+          "fn": 16,
+          "mcc": 0.4632460126461429,
+          "accuracy": 0.7371794871794872,
+          "sensitivity": 0.7333333333333333,
+          "specificity": 0.7395833333333334,
+          "auroc": 0.8184027777777778,
+          "average_precision": 0.733791203651898,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 43,
+          "tn": 75,
+          "fp": 21,
+          "fn": 17,
+          "mcc": 0.49247479106747843,
+          "accuracy": 0.7564102564102564,
+          "sensitivity": 0.7166666666666667,
+          "specificity": 0.78125,
+          "auroc": 0.8184027777777778,
+          "average_precision": 0.733791203651898,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        }
+      }
+    }
+  },
+  "robustness": {
+    "22": {
+      "full": {
+        "selected": {
+          "threshold": 0.43,
+          "tp": 68,
+          "tn": 80,
+          "fp": 16,
+          "fn": 10,
+          "mcc": 0.7017624188217068,
+          "accuracy": 0.8505747126436781,
+          "sensitivity": 0.8717948717948718,
+          "specificity": 0.8333333333333334,
+          "auroc": 0.9168002136752137,
+          "average_precision": 0.9050723344922862,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 65,
+          "tn": 80,
+          "fp": 16,
+          "fn": 13,
+          "mcc": 0.6646724454275253,
+          "accuracy": 0.8333333333333334,
+          "sensitivity": 0.8333333333333334,
+          "specificity": 0.8333333333333334,
+          "auroc": 0.9168002136752137,
+          "average_precision": 0.9050723344922862,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        }
+      },
+      "historical_overlap_excluded": {
+        "selected": {
+          "threshold": 0.43,
+          "tp": 52,
+          "tn": 80,
+          "fp": 16,
+          "fn": 8,
+          "mcc": 0.686773437176115,
+          "accuracy": 0.8461538461538461,
+          "sensitivity": 0.8666666666666667,
+          "specificity": 0.8333333333333334,
+          "auroc": 0.9107638888888889,
+          "average_precision": 0.8706001360893196,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 50,
+          "tn": 80,
+          "fp": 16,
+          "fn": 10,
+          "mcc": 0.6564879518897745,
+          "accuracy": 0.8333333333333334,
+          "sensitivity": 0.8333333333333334,
+          "specificity": 0.8333333333333334,
+          "auroc": 0.9107638888888889,
+          "average_precision": 0.8706001360893196,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        }
+      }
+    },
+    "33": {
+      "full": {
+        "selected": {
+          "threshold": 0.43,
+          "tp": 59,
+          "tn": 86,
+          "fp": 10,
+          "fn": 19,
+          "mcc": 0.6630916246899677,
+          "accuracy": 0.8333333333333334,
+          "sensitivity": 0.7564102564102564,
+          "specificity": 0.8958333333333334,
+          "auroc": 0.9318910256410257,
+          "average_precision": 0.9127516777273282,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 56,
+          "tn": 88,
+          "fp": 8,
+          "fn": 22,
+          "mcc": 0.6544962831180821,
+          "accuracy": 0.8275862068965517,
+          "sensitivity": 0.717948717948718,
+          "specificity": 0.9166666666666666,
+          "auroc": 0.9318910256410257,
+          "average_precision": 0.9127516777273282,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        }
+      },
+      "historical_overlap_excluded": {
+        "selected": {
+          "threshold": 0.43,
+          "tp": 44,
+          "tn": 86,
+          "fp": 10,
+          "fn": 16,
+          "mcc": 0.6433984073108496,
+          "accuracy": 0.8333333333333334,
+          "sensitivity": 0.7333333333333333,
+          "specificity": 0.8958333333333334,
+          "auroc": 0.9262152777777778,
+          "average_precision": 0.8755324446382976,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 41,
+          "tn": 88,
+          "fp": 8,
+          "fn": 19,
+          "mcc": 0.6288869216733357,
+          "accuracy": 0.8269230769230769,
+          "sensitivity": 0.6833333333333333,
+          "specificity": 0.9166666666666666,
+          "auroc": 0.9262152777777778,
+          "average_precision": 0.8755324446382976,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        }
+      }
+    },
+    "44": {
+      "full": {
+        "selected": {
+          "threshold": 0.43,
+          "tp": 72,
+          "tn": 62,
+          "fp": 34,
+          "fn": 6,
+          "mcc": 0.5798548476358686,
+          "accuracy": 0.7701149425287356,
+          "sensitivity": 0.9230769230769231,
+          "specificity": 0.6458333333333334,
+          "auroc": 0.9173344017094017,
+          "average_precision": 0.8991274937762513,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 70,
+          "tn": 75,
+          "fp": 21,
+          "fn": 8,
+          "mcc": 0.6757592520743596,
+          "accuracy": 0.8333333333333334,
+          "sensitivity": 0.8974358974358975,
+          "specificity": 0.78125,
+          "auroc": 0.9173344017094017,
+          "average_precision": 0.8991274937762513,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        }
+      },
+      "historical_overlap_excluded": {
+        "selected": {
+          "threshold": 0.43,
+          "tp": 56,
+          "tn": 62,
+          "fp": 34,
+          "fn": 4,
+          "mcc": 0.5703239082042416,
+          "accuracy": 0.7564102564102564,
+          "sensitivity": 0.9333333333333333,
+          "specificity": 0.6458333333333334,
+          "auroc": 0.9149305555555556,
+          "average_precision": 0.8638683482620291,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 54,
+          "tn": 75,
+          "fp": 21,
+          "fn": 6,
+          "mcc": 0.6633528752007012,
+          "accuracy": 0.8269230769230769,
+          "sensitivity": 0.9,
+          "specificity": 0.78125,
+          "auroc": 0.9149305555555556,
+          "average_precision": 0.8638683482620291,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        }
+      }
+    },
+    "55": {
+      "full": {
+        "selected": {
+          "threshold": 0.43,
+          "tp": 77,
+          "tn": 37,
+          "fp": 59,
+          "fn": 1,
+          "mcc": 0.4484975065661421,
+          "accuracy": 0.6551724137931034,
+          "sensitivity": 0.9871794871794872,
+          "specificity": 0.3854166666666667,
+          "auroc": 0.8977029914529915,
+          "average_precision": 0.8714845232786366,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 77,
+          "tn": 44,
+          "fp": 52,
+          "fn": 1,
+          "mcc": 0.5059900911134941,
+          "accuracy": 0.6954022988505747,
+          "sensitivity": 0.9871794871794872,
+          "specificity": 0.4583333333333333,
+          "auroc": 0.8977029914529915,
+          "average_precision": 0.8714845232786366,
+          "n": 174,
+          "positive": 78,
+          "negative": 96
+        }
+      },
+      "historical_overlap_excluded": {
+        "selected": {
+          "threshold": 0.43,
+          "tp": 59,
+          "tn": 37,
+          "fp": 59,
+          "fn": 1,
+          "mcc": 0.4179366610284134,
+          "accuracy": 0.6153846153846154,
+          "sensitivity": 0.9833333333333333,
+          "specificity": 0.3854166666666667,
+          "auroc": 0.8939236111111111,
+          "average_precision": 0.8271291539465304,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        },
+        "fixed": {
+          "threshold": 0.5,
+          "tp": 59,
+          "tn": 44,
+          "fp": 52,
+          "fn": 1,
+          "mcc": 0.47428361235124383,
+          "accuracy": 0.6602564102564102,
+          "sensitivity": 0.9833333333333333,
+          "specificity": 0.4583333333333333,
+          "auroc": 0.8939236111111111,
+          "average_precision": 0.8271291539465304,
+          "n": 156,
+          "positive": 60,
+          "negative": 96
+        }
+      }
+    }
+  },
+  "paired_intervals": {
+    "full": {
+      "post_cnn3_film": {
+        "auroc": {
+          "difference": 0.0033386752136751463,
+          "interval": [
+            -0.004264066121161458,
+            0.011815252416756183
+          ]
+        },
+        "mcc": {
+          "difference": -0.0018262867312095477,
+          "interval": [
+            -0.03666138827053249,
+            0.03103997443517228
+          ]
+        }
+      },
+      "cpplocpred_refit": {
+        "auroc": {
+          "difference": 0.014957264957264904,
+          "interval": [
+            -0.013091608145590064,
+            0.04448565998702521
+          ]
+        },
+        "mcc": {
+          "difference": 0.07372136324971823,
+          "interval": [
+            -0.04138393478283801,
+            0.19036554282710824
+          ]
+        }
+      },
+      "mlcpp_refit": {
+        "auroc": {
+          "difference": 0.01522435897435892,
+          "interval": [
+            -0.012375635122872182,
+            0.04463678561465037
+          ]
+        },
+        "mcc": {
+          "difference": 0.102909912267791,
+          "interval": [
+            -0.012357915695426843,
+            0.21757071452514287
+          ]
+        }
+      },
+      "mlcpp2_refit": {
+        "auroc": {
+          "difference": 0.04166666666666663,
+          "interval": [
+            0.005134702884702836,
+            0.08074368243104374
+          ]
+        },
+        "mcc": {
+          "difference": 0.0849797958825117,
+          "interval": [
+            -0.010466055184782096,
+            0.1840966237624192
+          ]
+        }
+      },
+      "perseucpp_refit": {
+        "auroc": {
+          "difference": 0.023237179487179516,
+          "interval": [
+            -0.006796288527780219,
+            0.05536469344608885
+          ]
+        },
+        "mcc": {
+          "difference": 0.15556825665224838,
+          "interval": [
+            0.04909098969992269,
+            0.2660007613580511
+          ]
+        }
+      },
+      "plm4cpps_refit": {
+        "auroc": {
+          "difference": 0.01128472222222221,
+          "interval": [
+            -0.022390404862899595,
+            0.04544813766887731
+          ]
+        },
+        "mcc": {
+          "difference": 0.052951088053925344,
+          "interval": [
+            -0.04075967794781438,
+            0.14617375705934438
+          ]
+        }
+      },
+      "siamesecpp_refit": {
+        "auroc": {
+          "difference": 0.03979700854700852,
+          "interval": [
+            0.0009236341448150897,
+            0.08179016423929217
+          ]
+        },
+        "mcc": {
+          "difference": 0.1161273102281426,
+          "interval": [
+            0.009827726711363685,
+            0.22291926491325714
+          ]
+        }
+      },
+      "kelm_cpppred_refit": {
+        "auroc": {
+          "difference": 0.04513888888888884,
+          "interval": [
+            0.013457023774930214,
+            0.0807466065788076
+          ]
+        },
+        "mcc": {
+          "difference": 0.15556825665224838,
+          "interval": [
+            0.04764651217270013,
+            0.26497420176920605
+          ]
+        }
+      },
+      "kelm_cpppred_refit_motifs_refitted": {
+        "auroc": {
+          "difference": 0.03298611111111105,
+          "interval": [
+            0.0037710437710438667,
+            0.06489007328447705
+          ]
+        },
+        "mcc": {
+          "difference": 0.08007564805962242,
+          "interval": [
+            -0.02251158390053718,
+            0.1840666586750365
+          ]
+        }
+      },
+      "composition_floor": {
+        "auroc": {
+          "difference": 0.0625,
+          "interval": [
+            0.025249489082643177,
+            0.10445767827154274
+          ]
+        },
+        "mcc": {
+          "difference": 0.19022569449187632,
+          "interval": [
+            0.07269235761684337,
+            0.31227319818144844
+          ]
+        }
+      },
+      "charge_floor": {
+        "auroc": {
+          "difference": 0.14877136752136755,
+          "interval": [
+            0.0835973260428203,
+            0.2180440441439527
+          ]
+        },
+        "mcc": {
+          "difference": 0.3063208909126996,
+          "interval": [
+            0.16856904482085178,
+            0.44323785024313056
+          ]
+        }
+      },
+      "cepfi_v3": {
+        "auroc": {
+          "difference": -0.006677350427350404,
+          "interval": [
+            -0.016682113067655213,
+            0.002389486260453988
+          ]
+        },
+        "mcc": {
+          "difference": 0.03705088934276235,
+          "interval": [
+            -0.04625183488233726,
+            0.12022908173320945
+          ]
+        }
+      },
+      "graphcpp_refit": {
+        "auroc": {
+          "difference": 0.04807692307692302,
+          "interval": [
+            0.008615176584949974,
+            0.09049409237379158
+          ]
+        },
+        "mcc": {
+          "difference": 0.102909912267791,
+          "interval": [
+            -0.01160026778814866,
+            0.21610612306181873
+          ]
+        }
+      },
+      "practicpp_refit": {
+        "auroc": {
+          "difference": 0.01869658119658113,
+          "interval": [
+            -0.021566205329295336,
+            0.061224774468303086
+          ]
+        },
+        "mcc": {
+          "difference": 0.04977227088323055,
+          "interval": [
+            -0.0603267621946686,
+            0.16297680159716735
+          ]
+        }
+      },
+      "protbert_esm2_fusion_reconstruction": {
+        "auroc": {
+          "difference": 0.06477029914529908,
+          "interval": [
+            0.01706242219109871,
+            0.11830832540368547
+          ]
+        },
+        "mcc": {
+          "difference": 0.1935890457509465,
+          "interval": [
+            0.07413361671331838,
+            0.31590172865588023
+          ]
+        }
+      }
+    },
+    "historical_overlap_excluded": {
+      "post_cnn3_film": {
+        "auroc": {
+          "difference": 0.005555555555555536,
+          "interval": [
+            -0.003566576086956541,
+            0.015595019684286926
+          ]
+        },
+        "mcc": {
+          "difference": 0.011333449859864508,
+          "interval": [
+            0.0,
+            0.036426006440461914
+          ]
+        }
+      },
+      "cpplocpred_refit": {
+        "auroc": {
+          "difference": 0.01953125,
+          "interval": [
+            -0.010668158849122807,
+            0.051561599769322
+          ]
+        },
+        "mcc": {
+          "difference": 0.09466658293529495,
+          "interval": [
+            -0.031149323750445605,
+            0.22259209100209576
+          ]
+        }
+      },
+      "mlcpp_refit": {
+        "auroc": {
+          "difference": 0.017881944444444464,
+          "interval": [
+            -0.01211570339075673,
+            0.050581597014716435
+          ]
+        },
+        "mcc": {
+          "difference": 0.12341013433142611,
+          "interval": [
+            0.004708423013347174,
+            0.2444541070978676
+          ]
+        }
+      },
+      "mlcpp2_refit": {
+        "auroc": {
+          "difference": 0.041319444444444464,
+          "interval": [
+            0.001018798720904643,
+            0.08434365585681378
+          ]
+        },
+        "mcc": {
+          "difference": 0.08993077386551429,
+          "interval": [
+            -0.007336691479780271,
+            0.19130919076671363
+          ]
+        }
+      },
+      "perseucpp_refit": {
+        "auroc": {
+          "difference": 0.023263888888888862,
+          "interval": [
+            -0.00810187472551604,
+            0.056835637480798784
+          ]
+        },
+        "mcc": {
+          "difference": 0.16359386892542893,
+          "interval": [
+            0.05408721798757905,
+            0.2782286173889718
+          ]
+        }
+      },
+      "plm4cpps_refit": {
+        "auroc": {
+          "difference": 0.011111111111111072,
+          "interval": [
+            -0.02548783006455961,
+            0.0484045829545501
+          ]
+        },
+        "mcc": {
+          "difference": 0.06461937168277976,
+          "interval": [
+            -0.03461813480361729,
+            0.16347063478281304
+          ]
+        }
+      },
+      "siamesecpp_refit": {
+        "auroc": {
+          "difference": 0.04184027777777777,
+          "interval": [
+            0.0005175462894853962,
+            0.08644725488818096
+          ]
+        },
+        "mcc": {
+          "difference": 0.1394867512453566,
+          "interval": [
+            0.034772145960356216,
+            0.24707517765373027
+          ]
+        }
+      },
+      "kelm_cpppred_refit": {
+        "auroc": {
+          "difference": 0.05659722222222219,
+          "interval": [
+            0.023938245737749962,
+            0.09454358270418672
+          ]
+        },
+        "mcc": {
+          "difference": 0.1800421065280472,
+          "interval": [
+            0.07488840594618931,
+            0.29020282657062546
+          ]
+        }
+      },
+      "kelm_cpppred_refit_motifs_refitted": {
+        "auroc": {
+          "difference": 0.042013888888888906,
+          "interval": [
+            0.011730217253222734,
+            0.07624707917761585
+          ]
+        },
+        "mcc": {
+          "difference": 0.10628636527725588,
+          "interval": [
+            0.003833143453678329,
+            0.21312990657908837
+          ]
+        }
+      },
+      "composition_floor": {
+        "auroc": {
+          "difference": 0.053298611111111116,
+          "interval": [
+            0.018549324159108396,
+            0.09111218337915712
+          ]
+        },
+        "mcc": {
+          "difference": 0.16729557396454287,
+          "interval": [
+            0.0411429433111711,
+            0.29661516867517684
+          ]
+        }
+      },
+      "charge_floor": {
+        "auroc": {
+          "difference": 0.15954861111111107,
+          "interval": [
+            0.09080301064391273,
+            0.23346864998040948
+          ]
+        },
+        "mcc": {
+          "difference": 0.3806046957549299,
+          "interval": [
+            0.22478129220012683,
+            0.5391567378279701
+          ]
+        }
+      },
+      "cepfi_v3": {
+        "auroc": {
+          "difference": -0.0060763888888888395,
+          "interval": [
+            -0.017238510161202023,
+            0.004252958579881616
+          ]
+        },
+        "mcc": {
+          "difference": 0.04225066325397986,
+          "interval": [
+            -0.049384462175243,
+            0.13687896338119143
+          ]
+        }
+      },
+      "graphcpp_refit": {
+        "auroc": {
+          "difference": 0.04427083333333337,
+          "interval": [
+            0.002218535464530597,
+            0.09107180039745816
+          ]
+        },
+        "mcc": {
+          "difference": 0.1072418102964896,
+          "interval": [
+            -0.009691769315498823,
+            0.22644923174599457
+          ]
+        }
+      },
+      "practicpp_refit": {
+        "auroc": {
+          "difference": 0.017708333333333326,
+          "interval": [
+            -0.027242922566342077,
+            0.06552644181810305
+          ]
+        },
+        "mcc": {
+          "difference": 0.06584781863030187,
+          "interval": [
+            -0.058318154721368594,
+            0.1944168666857472
+          ]
+        }
+      },
+      "protbert_esm2_fusion_reconstruction": {
+        "auroc": {
+          "difference": 0.08854166666666663,
+          "interval": [
+            0.03387476144897743,
+            0.14883151181962717
+          ]
+        },
+        "mcc": {
+          "difference": 0.2500990158492861,
+          "interval": [
+            0.1213151536661572,
+            0.3836090137151892
+          ]
+        }
+      }
+    }
+  },
+  "bootstrap": {
+    "draws": 20000,
+    "seed": 20261128
+  }
+}

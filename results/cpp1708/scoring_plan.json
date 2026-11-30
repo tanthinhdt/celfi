@@ -1,0 +1,38 @@
+{
+  "plan": {
+    "sha256": "f94bd4096d5921106150b81a23d9da027bfd5b1f939248f19ae8c5a197f3bb3d",
+    "bytes": 39498
+  },
+  "selection": {
+    "sha256": "bfa54f2ea6d11210b5f2a202118c10ed36e548f8391443f9313eddaa1c8227d0",
+    "bytes": 22562
+  },
+  "refits": {
+    "11": {
+      "sha256": "f3f37a00da7b38a8b88bf25a7109059c1064a927693e2f3a7822edfefefe9bff",
+      "bytes": 19767
+    },
+    "22": {
+      "sha256": "0c7236e8133187c24aef313cd05edf5b8f783b24f5ccd8eb46cdf73fbee48333",
+      "bytes": 19768
+    },
+    "33": {
+      "sha256": "af0a83cdb7a9783e58a909b73a05f4b6a1d7a4a7c06b3c42fa6c7f9850740bfc",
+      "bytes": 19768
+    },
+    "44": {
+      "sha256": "0691943df7ba5562a0d1de551ae6872f2e919b6f6a866a2823734467da56697a",
+      "bytes": 19768
+    },
+    "55": {
+      "sha256": "3c09b158014551fd9f9245a82785c3cffb1dc7ec1207cc1407072a2092967e5d",
+      "bytes": 19768
+    }
+  },
+  "development_oof": {
+    "sha256": "eca477c9e51b222b17d1b14a0806348fec129b5540ba0fe65f28a369e2f0c118",
+    "bytes": 70796
+  },
+  "threshold": 0.43,
+  "epochs": 1
+}

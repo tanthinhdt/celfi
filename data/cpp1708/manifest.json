@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "dataset": "cpp1708",
+  "study": "cpp_benchmark_trial_cpp1708_v1",
+  "protocol": "experiments/cpp_benchmark_trial_cpp1708_v1/protocol.md",
+  "search_protocol": "experiments/cpp_benchmark_search_v1/protocol.md",
+  "design": "the benchmark's own published split: train + val as the development pool with grouped five-fold CV inside it, and the published test set scored exactly once",
+  "source": {
+    "path": "data/curated/cpp_literature_benchmarks/v1/benchmark_records.csv",
+    "sha256": "cb4b07ca55b80b027420159096213e78e8bc95725b916ac9ce7a5618c53557ce",
+    "bytes": 948143
+  },
+  "curated_records": 1872,
+  "removed_records": {
+    "non_standard_20": [
+      "cpp1708:test:00016",
+      "cpp1708:test:00032",
+      "cpp1708:test:00063",
+      "cpp1708:test:00066",
+      "cpp1708:test:00080",
+      "cpp1708:test:00082",
+      "cpp1708:test:00110",
+      "cpp1708:test:00113",
+      "cpp1708:test:00138",
+      "cpp1708:test:00142",
+      "cpp1708:test:00167",
+      "cpp1708:test:00171",
+      "cpp1708:test:00183",
+      "cpp1708:train:00020",
+      "cpp1708:train:00038",
+      "cpp1708:train:00060",
+      "cpp1708:train:00085",
+      "cpp1708:train:00138",
+      "cpp1708:train:00141",
+      "cpp1708:train:00181",
+      "cpp1708:train:00192",
+      "cpp1708:train:00217",
+      "cpp1708:train:00227",
+      "cpp1708:train:00240",
+      "cpp1708:train:00251",
+      "cpp1708:train:00254",
+      "cpp1708:train:00257",
+      "cpp1708:train:00266",
+      "cpp1708:train:00391",
+      "cpp1708:train:00408",
+      "cpp1708:train:00430",
+      "cpp1708:train:00432",
+      "cpp1708:train:00493",
+      "cpp1708:train:00528",
+      "cpp1708:train:00540",
+      "cpp1708:train:00547",
+      "cpp1708:train:00563",
+      "cpp1708:train:00644",
+      "cpp1708:train:00645",
+      "cpp1708:train:00661",
+      "cpp1708:train:00728",
+      "cpp1708:train:00770",
+      "cpp1708:train:00851",
+      "cpp1708:train:00895",
+      "cpp1708:train:00925",
+      "cpp1708:train:00931",
+      "cpp1708:train:00980",
+      "cpp1708:train:01008",
+      "cpp1708:train:01046",
+      "cpp1708:train:01074",
+      "cpp1708:train:01100",
+      "cpp1708:train:01134",
+      "cpp1708:train:01136",
+      "cpp1708:train:01142",
+      "cpp1708:train:01153",
+      "cpp1708:train:01165",
+      "cpp1708:train:01169",
+      "cpp1708:train:01196",
+      "cpp1708:train:01255",
+      "cpp1708:train:01270",
+      "cpp1708:train:01284",
+      "cpp1708:train:01304",
+      "cpp1708:train:01307",
+      "cpp1708:train:01350",
+      "cpp1708:train:01386",
+      "cpp1708:train:01422",
+      "cpp1708:train:01428",
+      "cpp1708:train:01463",
+      "cpp1708:val:00007",
+      "cpp1708:val:00038",
+      "cpp1708:val:00049",
+      "cpp1708:val:00065",
+      "cpp1708:val:00069",
+      "cpp1708:val:00071",
+      "cpp1708:val:00134",
+      "cpp1708:val:00155",
+      "cpp1708:val:00183"
+    ],
+    "outside_length_contract": [
+      "cpp1708:test:00101",
+      "cpp1708:train:00212",
+      "cpp1708:train:00717",
+      "cpp1708:train:00786",
+      "cpp1708:train:00819",
+      "cpp1708:val:00050"
+    ],
+    "test_sequence_present_in_development": [
+      "cpp1708:train:00052",
+      "cpp1708:train:01335"
+    ],
+    "duplicate_sequence_label_pair_development": [
+      "cpp1708:train:00389",
+      "cpp1708:train:00740",
+      "cpp1708:train:01327",
+      "cpp1708:train:01437",
+      "cpp1708:train:01476",
+      "cpp1708:val:00072"
+    ],
+    "duplicate_sequence_label_pair_test": []
+  },
+  "removed_reason": {
+    "non_standard_20": "outside the project's 20-letter residue input view",
+    "outside_length_contract": "length outside 5..50, the frozen contract",
+    "test_sequence_present_in_development": "the published split shares these sequences between train/val and test; they are removed from DEVELOPMENT so the published test set stays exactly as released",
+    "duplicate_sequence_label_pair_development": "identical input and label",
+    "duplicate_sequence_label_pair_test": "identical input and label",
+    "applied_to": "every arm equally; the original rows stay in the curated table"
+  },
+  "development": {
+    "records": 1607,
+    "positive": 781,
+    "negative": 826,
+    "folds": 5,
+    "fold_seed": 20261122,
+    "fold_sizes": {
+      "0": 321,
+      "1": 321,
+      "2": 322,
+      "3": 322,
+      "4": 321
+    },
+    "fold_positives": {
+      "0": 159,
+      "1": 159,
+      "2": 153,
+      "3": 153,
+      "4": 157
+    },
+    "n_clusters": 1584
+  },
+  "test": {
+    "records": 174,
+    "positive": 78,
+    "negative": 96,
+    "n_clusters": 174
+  },
+  "targets": {
+    "test_full": {
+      "records": 174,
+      "positive": 78
+    },
+    "test_absent_from_our_pool": {
+      "records": 156,
+      "positive": 60,
+      "negative": 96
+    }
+  },
+  "entanglement": {
+    "test_in_our_development_pool": 18,
+    "test_in_our_pool_with_opposite_label": 0
+  },
+  "cluster_policy": "local Smith-Waterman identity normalized by the longer sequence >= 0.80, plus same-residue homopolymer merging",
+  "identity_cutoff": 0.8,
+  "model_fitted": false,
+  "panel_v2_exposures": 0,
+  "files": {
+    "development.csv": {
+      "sha256": "9dc8a3b35108013769075d2af7567e0c34cc241eab14007bb0c72b007b96372e",
+      "bytes": 99485
+    },
+    "test.csv": {
+      "sha256": "b8d7073421b30e7e0cfb7a077a93832fff6bc2d7f5c18e29b6b5bede7742d8ea",
+      "bytes": 9741
+    }
+  },
+  "builder": {
+    "sha256": "bc07abb480eea5f6ff699d453b1726f23034765e7822003ab0bbc33836e56808",
+    "bytes": 13369
+  }
+}

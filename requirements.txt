@@ -1,0 +1,12 @@
+# Install torch from the official CPU or CUDA index for your platform first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch==2.8.0
+numpy==1.26.4
+biopython==1.85
+
+# Only needed to extract frozen ESM-C residue states (scripts/extract_embeddings.py).
+# The weights themselves are not redistributed; see PROVENANCE.md.
+# esm==3.2.1
+
+# Only needed to run the test suite.
+# pytest>=8

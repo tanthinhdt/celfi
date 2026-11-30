@@ -1,0 +1,38 @@
+{
+  "plan": {
+    "sha256": "f94bd4096d5921106150b81a23d9da027bfd5b1f939248f19ae8c5a197f3bb3d",
+    "bytes": 39498
+  },
+  "scoring_plan": {
+    "sha256": "ec6e8abcbb25c372b340b4cb69e7903770f07465cc059e4b70914cb8b3f6c453",
+    "bytes": 1047
+  },
+  "test_inputs": {
+    "split": {
+      "sha256": "b8d7073421b30e7e0cfb7a077a93832fff6bc2d7f5c18e29b6b5bede7742d8ea",
+      "bytes": 9741
+    },
+    "descriptors": {
+      "sha256": "fc64a047c78751f89b24b6beb8d34470a50e6477b9c41dcd108ce2a5f8e1f517",
+      "bytes": 1411
+    },
+    "esmc": {
+      "sha256": "a093ab675ee59e603708de94e7af8760f251813e85f657e4653b4bab0c90aff4",
+      "bytes": 1826
+    }
+  },
+  "runtime": {
+    "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Mar 19 2026, 20:20:58) [GCC 14.3.0]",
+    "torch": "2.8.0+cu128",
+    "numpy": "1.26.4",
+    "host": "project-1",
+    "gpu": "NVIDIA L40S",
+    "job": "4971",
+    "vram_grant_gb": "2"
+  },
+  "scoring_passes_per_refit": 1,
+  "predictions": {
+    "sha256": "9f2bc25e7be75dc20d0c19f8862238fda451a3b6a4d9f3d29df5a7d39fd42eae",
+    "bytes": 45597
+  }
+}

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Fetched, not redistributed (see PROVENANCE.md)
+celfi/reference_tables/
+upstream/
+data/cpp1708/development.csv
+data/cpp1708/test.csv
+
+# Derived caches and run outputs
+cache/
+runs/

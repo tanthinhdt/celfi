@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "plan": {
+    "sha256": "f94bd4096d5921106150b81a23d9da027bfd5b1f939248f19ae8c5a197f3bb3d",
+    "bytes": 39498
+  },
+  "scoring": {
+    "sha256": "3cb9a4f5a568630eadc749331c0fec076c8ef430aec1ed4a5f6f75f2f3fa8a87",
+    "bytes": 1075
+  },
+  "source": {
+    "sha256": "f03fa0d227cd4357c99658e45c4aff648cc9b28e7d6aa933584b83e94af563f1",
+    "bytes": 15587
+  },
+  "bootstrap_source": {
+    "sha256": "bfe2c56735b37d622a99d427ecde9d4f93299a778aa3ecb05d267be902d73026",
+    "bytes": 16347
+  },
+  "runtime": {
+    "job": "342",
+    "host": "node02",
+    "python": "3.11.5",
+    "numpy": "1.26.4"
+  },
+  "matched_comparators": 16,
+  "new_test_predictions": 870,
+  "threshold_replayed": true,
+  "primary_model_promoted": false,
+  "files": {
+    "metrics.csv": {
+      "sha256": "807d7fc4308dac20cfbdb6b0e701216eac9662a41c3e3d5dd257de25fb7bb9c6",
+      "bytes": 8521
+    },
+    "analysis.json": {
+      "sha256": "867ab0a4903238291bd63beef8759abd162a9781f03846b83e936531b0c8becc",
+      "bytes": 53489
+    },
+    "REPORT.md": {
+      "sha256": "9b30b70bc2b3a3420e963898e6db1ea5116fe85aab0c2720f18fa816ac582bf6",
+      "bytes": 6129
+    }
+  }
+}
